@@ -1,0 +1,488 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="alternate" type="text/markdown" href="../../en/start/install.md" />
+<link rel="index" type="text/plain" href="../../llms.txt" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Install Manager &mdash; EmoraOS Dev Kit</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+      <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+      <link rel="stylesheet" type="text/css" href="../../_static/agent-copy.css?v=c44398d2" />
+
+  
+    <link rel="canonical" href="https://emoraos.github.io/devkit-docs/en/start/install.html" />
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=3d2c1b59"></script>
+      <script src="../../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="../../_static/copybutton.js?v=f281be69"></script>
+      <script src="../../_static/translations.js?v=beaddf03"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+      <script src="../../_static/agent-copy.js?v=255afe06"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="First run" href="first-run.html" />
+    <link rel="prev" title="EmoraOS Dev Kit" href="../index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../README.html" class="icon icon-home">
+            EmoraOS Dev Kit
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../zh-cn/index.html">中文手册</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../zh-cn/index.html#id1">快速入门</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/start/install.html">安装与下载</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/start/install.html#mqtt">准备 MQTT</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/start/install.html#python">准备自己的 Python 项目</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/start/first-run.html">首次运行</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/start/first-run.html#id2">启动管理软件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/start/first-run.html#id3">添加设备</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/start/first-run.html#id4">连接消息服务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/start/first-run.html#rmc-module">开发范例：用 RMC Module 显示呼吸率</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/start/first-run.html#agent">给 Agent 的项目目录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../zh-cn/index.html#id2">硬件模块</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/hardware/rmc-module.html">RMC Module</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/rmc-module.html#id1">怎样隔空测到呼吸</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/rmc-module.html#id2">连接电脑</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/rmc-module.html#id3">在管理软件中检查模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/rmc-module.html#id7">摆放与采集</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/rmc-module.html#id8">看指示灯</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/rmc-module.html#id9">机体坐标与传感器参数</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/hardware/led-module.html">LED Module</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/led-module.html#id1">灯面坐标</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/led-module.html#id2">坐标怎样变成灯光</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/led-module.html#id3">开关机和按钮</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/led-module.html#id4">看白灯和红灯</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/led-module.html#id5">首次使用 LED Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/led-module.html#usb">切换 USB 与无线控制</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/hardware/receiver.html">2.4G 接收机</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/receiver.html#id1">首次连接</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/receiver.html#id2">配置无线连接</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/receiver.html#id6">确认无线控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/receiver.html#id7">配对结果待核对</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/receiver.html#id8">组网容量和覆盖</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/receiver.html#id9">在现场检查无线覆盖</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/hardware/receiver.html#id10">下一步</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../zh-cn/index.html#id3">管理软件</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/manager/gui.html">设备与示例程序</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/gui.html#id2">设备</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/gui.html#id5">服务连接</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/gui.html#id6">示例程序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/gui.html#id8">任务与事件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/gui.html#id9">设置</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/gui.html#id10">关于</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/manager/services.html">服务连接</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/services.html#mqtt-broker">连接 MQTT Broker</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/services.html#id2">为应用选择连接文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/manager/services.html#id3">连接远程生理推理服务</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../zh-cn/index.html#id4">示例程序</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/demos/rmc-studio.html">RMC Studio</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/rmc-studio.html#id1">雷达点云</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/rmc-studio.html#id2">生理信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/rmc-studio.html#id3">双麦声源定位</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/rmc-studio.html#id4">用源码开发</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/rmc-studio.html#id5">下一步</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/demos/led-studio.html">LED Studio</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/led-studio.html#id1">输入与显示刷新率</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/led-studio.html#id2">连接并启动</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/led-studio.html#id3">输出画面并关灯</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/led-studio.html#id4">播放中断后怎样恢复</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/led-studio.html#id5">用源码开发</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/demos/led-studio.html#id6">下一步</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../zh-cn/index.html#id5">编程指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/guides/discover.html">列出设备与 UID</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/discover.html#id1">运行示例</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/discover.html#id2">完整示例</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/guides/radar-vitals.html">读取呼吸率</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/radar-vitals.html#id2">启动采集</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/radar-vitals.html#id3">判断读数</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/radar-vitals.html#id4">完整示例</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/guides/led-pixel.html">点亮一颗灯</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/led-pixel.html#id2">先检查坐标</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/led-pixel.html#led-module">发送到 LED Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/led-pixel.html#id3">完整示例</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/guides/new-demo.html">制作并分享 Demo</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/new-demo.html#id1">先试用离线包</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/guides/new-demo.html#id2">把模板换成你的应用</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../zh-cn/index.html#id6">接口参考</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/reference/python-sdk.html">Python SDK</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/reference/python-sdk.html#id1">安装到项目环境</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/reference/python-sdk.html#id2">常用调用</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/reference/mqtt.html">MQTT 主题与请求</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/reference/mqtt.html#id1">请求与回执</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/reference/mqtt.html#json">核心消息的 JSON 字段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/reference/mqtt.html#id2">设备请求与响应</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/reference/mqtt.html#id3">高级主题：查询与完成已有配网</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/reference/radar-vitals.html">生理指标与波形</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/reference/radar-vitals.html#id2">波形与速率</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/reference/led-frame.html">LED 帧格式</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../zh-cn/index.html#id7">黑客松</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/events/hackathon.html">黑客松现场指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/events/hackathon.html#id2">账号开通与设备借用</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/events/hackathon.html#id3">现场推理服务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/events/hackathon.html#id4">现场快速上手</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/events/hackathon.html#id5">飞书答疑群</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../zh-cn/index.html#id8">排障与版本</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/help/troubleshooting.html">常见问题</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../zh-cn/releases/compatibility.html">版本说明</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/releases/compatibility.html#id2">随包版本</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/releases/compatibility.html#id3">变更摘要</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../zh-cn/releases/compatibility.html#id4">重要变更</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">English handbook</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="../index.html#getting-started">Getting started</a><ul class="current">
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Install Manager</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#prepare-mqtt">Prepare MQTT</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#prepare-a-python-project">Prepare a Python project</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="first-run.html">First run</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="first-run.html#open-manager">Open Manager</a></li>
+<li class="toctree-l4"><a class="reference internal" href="first-run.html#add-a-device">Add a device</a></li>
+<li class="toctree-l4"><a class="reference internal" href="first-run.html#check-the-connection-for-demos">Check the connection for demos</a></li>
+<li class="toctree-l4"><a class="reference internal" href="first-run.html#development-example-display-breathing-rate-with-rmc-module">Development example: Display breathing rate with RMC Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="first-run.html#project-layout-for-your-agent">Project layout for your agent</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../index.html#hardware">Hardware</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../hardware/rmc-module.html">RMC Module</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/rmc-module.html#how-radar-picks-up-breathing">How radar picks up breathing</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/rmc-module.html#connect-and-collect-data">Connect and collect data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/rmc-module.html#position-the-module-and-read-the-indicators">Position the module and read the indicators</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/rmc-module.html#sensor-orientation">Sensor orientation</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../hardware/led-module.html">LED Module</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/led-module.html#find-a-pixel">Find a pixel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/led-module.html#from-coordinates-to-light">From coordinates to light</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/led-module.html#power-and-lights">Power and lights</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/led-module.html#pair-for-wireless-playback">Pair for wireless playback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/led-module.html#button-pairing">Button pairing</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/led-module.html#add-over-usb">Add over USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/led-module.html#switch-between-usb-and-wireless">Switch between USB and wireless</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../hardware/receiver.html">2.4G Receiver</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/receiver.html#connect-the-receiver">Connect the receiver</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/receiver.html#set-up-wireless-playback">Set up wireless playback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/receiver.html#check-a-pending-pairing">Check a pending pairing</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../hardware/receiver.html#check-coverage-at-your-venue">Check coverage at your venue</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../index.html#device-management">Device management</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../manager/gui.html">Devices and examples</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../manager/gui.html#devices">Devices</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../manager/gui.html#connections">Connections</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../manager/gui.html#examples">Examples</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../manager/gui.html#tasks-and-events">Tasks and events</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../manager/gui.html#settings">Settings</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../manager/gui.html#about">About</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../manager/services.html">Connections</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../manager/services.html#connect-to-mqtt">Connect to MQTT</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../manager/services.html#choose-an-access-file">Choose an access file</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../manager/services.html#connect-to-remote-inference">Connect to remote inference</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../index.html#demo-applications">Demo applications</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../demos/rmc-studio.html">RMC Studio</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../demos/rmc-studio.html#radar-point-cloud">Radar point cloud</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../demos/rmc-studio.html#heart-and-breathing-rate">Heart and breathing rate</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../demos/rmc-studio.html#stereo-sound-direction">Stereo sound direction</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../demos/rmc-studio.html#develop-with-the-source">Develop with the source</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../demos/led-studio.html">LED Studio</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../demos/led-studio.html#play-a-pattern">Play a pattern</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../demos/led-studio.html#resume-an-interrupted-animation">Resume an interrupted animation</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../demos/led-studio.html#develop-with-the-source">Develop with the source</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../index.html#guides">Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../guides/discover.html">List devices and UIDs</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../guides/discover.html#run-the-example">Run the example</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../guides/discover.html#complete-example">Complete example</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../guides/radar-vitals.html">Read breathing rate</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../guides/radar-vitals.html#start-a-capture">Start a capture</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../guides/radar-vitals.html#check-the-result">Check the result</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../guides/radar-vitals.html#complete-example">Complete example</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../guides/led-pixel.html">Light a pixel</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../guides/led-pixel.html#check-the-coordinates">Check the coordinates</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../guides/led-pixel.html#send-the-frame">Send the frame</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../guides/led-pixel.html#complete-example">Complete example</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../guides/new-demo.html">Build and share a demo</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../guides/new-demo.html#try-an-offline-package">Try an offline package</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../guides/new-demo.html#adapt-the-template">Adapt the template</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../index.html#reference">Reference</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../reference/python-sdk.html">Python SDK</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../reference/python-sdk.html#install-in-a-project">Install in a project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../reference/python-sdk.html#common-calls">Common calls</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/mqtt.html">MQTT topics and requests</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../reference/mqtt.html#inventory-request-and-response">Inventory request and response</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../reference/mqtt.html#complete-a-pending-pairing">Complete a pending pairing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/radar-vitals.html">Vital signs and waveforms</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../reference/radar-vitals.html#waveforms-and-rates">Waveforms and rates</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../reference/led-frame.html">LED frame format</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../index.html#hackathons">Hackathons</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../events/hackathon.html">Hackathon guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../events/hackathon.html#accounts-and-equipment">Accounts and equipment</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../events/hackathon.html#on-site-inference">On-site inference</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../events/hackathon.html#try-the-devices">Try the devices</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../events/hackathon.html#feishu-q-a-group">Feishu Q&amp;A group</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../index.html#support-and-versions">Support and versions</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../help/troubleshooting.html">Troubleshooting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../releases/compatibility.html">Release notes</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../releases/compatibility.html#bundled-versions">Bundled versions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../releases/compatibility.html#summary">Summary</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../releases/compatibility.html#key-changes">Key changes</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../CONTRIBUTING.html">维护手册</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../CONTRIBUTING.html#sphinx">用 Sphinx 构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../CONTRIBUTING.html#id1">链接与图示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../CONTRIBUTING.html#agent">给 Agent 的目录</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../CONTRIBUTING.html#id2">改稿和检查</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../CONTRIBUTING.html#id3">审核与公开</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../README.html">EmoraOS Dev Kit</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../README.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">EmoraOS Dev Kit</a></li>
+      <li class="breadcrumb-item active">Install Manager</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../en/start/install.md">View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="install-manager">
+<h1>Install Manager<a class="headerlink" href="#install-manager" title="Link to this heading"></a></h1>
+<p><a class="reference internal" href="../../zh-cn/start/install.html"><span class="std std-doc">中文</span></a></p>
+<p>Open the <a class="reference external" href="https://github.com/emoraos/dev-kit-manager-release/releases">EmoraOS Dev Kit Manager releases</a>, choose a version and select the installer for your system under <strong>Assets</strong>.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>System</p></th>
+<th class="head"><p>Installer</p></th>
+<th class="head"><p>Launch from</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Windows x64</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">.exe</span></code></p></td>
+<td><p>Start menu</p></td>
+</tr>
+<tr class="row-odd"><td><p>Ubuntu amd64</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">.deb</span></code></p></td>
+<td><p>Applications menu</p></td>
+</tr>
+</tbody>
+</table>
+<p>Manager includes Python for device checks and the bundled Studios. Have a USB data cable ready for your module.</p>
+<p>See the <a class="reference internal" href="../events/hackathon.html"><span class="std std-doc">hackathon guide</span></a> for equipment loans, on-site inference and the Q&amp;A group.</p>
+<section id="prepare-mqtt">
+<h2>Prepare MQTT<a class="headerlink" href="#prepare-mqtt" title="Link to this heading"></a></h2>
+<p>An MQTT broker carries device data and commands between Manager and the demos. For a shared broker, get the address, port and access files from its administrator. To run a local broker, install <a class="reference external" href="https://mosquitto.org/download/">Eclipse Mosquitto</a>. The broker should support MQTT 5.0 and 3.1.1.</p>
+<p>Once the broker is available, follow <a class="reference internal" href="first-run.html"><span class="std std-doc">First run</span></a> to open Manager and add your device.</p>
+</section>
+<section id="prepare-a-python-project">
+<h2>Prepare a Python project<a class="headerlink" href="#prepare-a-python-project" title="Link to this heading"></a></h2>
+<p>For your own application, get the <a class="reference internal" href="../reference/python-sdk.html"><span class="std std-doc">EmoraOS Dev Kit Manager Python SDK</span></a> and its dependencies from <code class="docutils literal notranslate"><span class="pre">examples/sdk-wheels</span></code> in the installation directory. To try the bundled demos, go straight to <a class="reference internal" href="first-run.html"><span class="std std-doc">First run</span></a>.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 agent-page">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Page Markdown</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>EmoraOS Dev Kit Manager 0.7.27-studio.144
+https://emoraos.github.io/devkit-docs/en/start/install.html
+https://emoraos.github.io/devkit-docs/llms.txt
+
+# Install Manager
+
+Open the [EmoraOS Dev Kit Manager releases](https://github.com/emoraos/dev-kit-manager-release/releases), choose a version and select the installer for your system under **Assets**.
+
+| System | Installer | Launch from |
+| --- | --- | --- |
+| Windows x64 | `.exe` | Start menu |
+| Ubuntu amd64 | `.deb` | Applications menu |
+
+Manager includes Python for device checks and the bundled Studios. Have a USB data cable ready for your module.
+
+See the [hackathon guide](../events/hackathon.md) for equipment loans, on-site inference and the Q&amp;A group.
+
+## Prepare MQTT
+
+An MQTT broker carries device data and commands between Manager and the demos. For a shared broker, get the address, port and access files from its administrator. To run a local broker, install [Eclipse Mosquitto](https://mosquitto.org/download/). The broker should support MQTT 5.0 and 3.1.1.
+
+Once the broker is available, follow [First run](first-run.md) to open Manager and add your device.
+
+## Prepare a Python project
+
+For your own application, get the [EmoraOS Dev Kit Manager Python SDK](../reference/python-sdk.md) and its dependencies from `examples/sdk-wheels` in the installation directory. To try the bundled demos, go straight to [First run](first-run.md).
+
+---
+
+Handbook 1.0 · 2026-12-16 · JBY
+</pre></div>
+</div>
+</div>
+</details><hr class="docutils" />
+<p>Handbook 1.0 · 2026-12-16 · JBY</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../index.html" class="btn btn-neutral float-left" title="EmoraOS Dev Kit" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="first-run.html" class="btn btn-neutral float-right" title="First run" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+# EmoraOS Dev Kit
+
+> EmoraOS Dev Kit 是 [EmoraOS](https://www.finnox.cn/zh/emora) 的硬件开发套件。RMC Module 采集信号，LED Module 提供灯光反馈。EmoraOS Dev Kit Manager 管理设备和示例。
+
+> EmoraOS Dev Kit is the hardware development kit for [EmoraOS](https://www.finnox.cn/en/emora). RMC Module provides sensor input and LED Module provides visual feedback. EmoraOS Dev Kit Manager manages devices and runs demos.
+
+> Manager 0.7.27-studio.144 · Python SDK 0.4.3 · MQTT v1 · RMC Studio 0.5.6 · LED Studio 0.3.69
+
+- README.md · 项目总览 / Project overview
+- zh-cn/ · 中文手册，与 en/ 的目录结构相同
+- en/ · English handbook with the same paths as zh-cn/
+- examples/ · 配套 Python 脚本 / Python examples
+- assets/ · 实物标注图和软件截图 / Hardware photos and screenshots
+
+## [中文手册](https://emoraos.github.io/devkit-docs/zh-cn/index.md)
+
+### 快速入门
+
+- [安装与下载](https://emoraos.github.io/devkit-docs/zh-cn/start/install.md) · Manager 发行列表、Windows 与 Ubuntu 安装、MQTT Broker
+- [首次运行](https://emoraos.github.io/devkit-docs/zh-cn/start/first-run.md) · 首次启动、添加设备、确认连接、开发范例与 Agent 目录
+
+### 硬件模块
+
+- [RMC Module](https://emoraos.github.io/devkit-docs/zh-cn/hardware/rmc-module.md) · USB1 接线、放置方向、雷达、双麦和选配摄像头
+- [LED Module](https://emoraos.github.io/devkit-docs/zh-cn/hardware/led-module.md) · 灯光输出、矩阵坐标、指示灯和连接方式
+- [2.4G 接收机](https://emoraos.github.io/devkit-docs/zh-cn/hardware/receiver.md) · 双 USB 配网、添加成员、换接收机
+
+### 管理软件
+
+- [设备与示例程序](https://emoraos.github.io/devkit-docs/zh-cn/manager/gui.md) · 设备发现、添加、诊断、示例管理与版本查询
+- [服务连接](https://emoraos.github.io/devkit-docs/zh-cn/manager/services.md) · MQTT Broker、连接文件、WebSocket V3/V4
+
+### 示例程序
+
+- [RMC Studio](https://emoraos.github.io/devkit-docs/zh-cn/demos/rmc-studio.md) · 雷达点云、生理信号、双麦声源定位和源码入口
+- [LED Studio](https://emoraos.github.io/devkit-docs/zh-cn/demos/led-studio.md) · 画板输出、刷新率、控制权与播放恢复
+
+### 编程指南
+
+- [列出设备与 UID](https://emoraos.github.io/devkit-docs/zh-cn/guides/discover.md) · viewer · 设备目录和完整硬件 UID · [list_devices.py](https://emoraos.github.io/devkit-docs/examples/list_devices.py)
+- [读取呼吸率](https://emoraos.github.io/devkit-docs/zh-cn/guides/radar-vitals.md) · viewer · radar.vitals 订阅与当前会话的有效呼吸率 · [radar_vitals.py](https://emoraos.github.io/devkit-docs/examples/radar_vitals.py)
+- [点亮一颗灯](https://emoraos.github.io/devkit-docs/zh-cn/guides/led-pixel.md) · operator · 单点灯光控制与离线预览 · [led_pixel.py](https://emoraos.github.io/devkit-docs/examples/led_pixel.py)
+- [制作并分享 Demo](https://emoraos.github.io/devkit-docs/zh-cn/guides/new-demo.md) · standalone · Blank Demo、分享、本地 ZIP
+
+### 接口参考
+
+- [Python SDK](https://emoraos.github.io/devkit-docs/zh-cn/reference/python-sdk.md) · Python SDK 安装、emoraos_manager 调用和访问权限
+- [MQTT 主题与请求](https://emoraos.github.io/devkit-docs/zh-cn/reference/mqtt.md) · MQTT 主题、JSON 消息、请求与回执
+- [生理指标与波形](https://emoraos.github.io/devkit-docs/zh-cn/reference/radar-vitals.md) · 心率、呼吸率、波形、会话匹配和缺测规则
+- [LED 帧格式](https://emoraos.github.io/devkit-docs/zh-cn/reference/led-frame.md) · RGB888 帧格式、192 字节、灯号和坐标
+
+### 黑客松
+
+- [黑客松现场指南](https://emoraos.github.io/devkit-docs/zh-cn/events/hackathon.md) · 2026 活动指引 · 设备借用、现场 Wi-Fi、V4 推理地址、答疑群
+
+### 排障与版本
+
+- [常见问题](https://emoraos.github.io/devkit-docs/zh-cn/help/troubleshooting.md) · 按设备状态、连接提示和数据缺失排查
+- [版本说明](https://emoraos.github.io/devkit-docs/zh-cn/releases/compatibility.md) · Manager 随包版本、独立更新与协议兼容性
+
+## [English handbook](https://emoraos.github.io/devkit-docs/en/index.md)
+
+### Getting started
+
+- [Install Manager](https://emoraos.github.io/devkit-docs/en/start/install.md) · Manager releases, Windows and Ubuntu installation, MQTT broker
+- [First run](https://emoraos.github.io/devkit-docs/en/start/first-run.md) · First launch, adding a device, connection checks, development example and agent index
+
+### Hardware
+
+- [RMC Module](https://emoraos.github.io/devkit-docs/en/hardware/rmc-module.md) · USB1, positioning, radar, stereo microphones and optional camera
+- [LED Module](https://emoraos.github.io/devkit-docs/en/hardware/led-module.md) · Lighting, matrix coordinates, indicators and connections
+- [2.4G Receiver](https://emoraos.github.io/devkit-docs/en/hardware/receiver.md) · pair over USB, add a saved member, switch receivers
+
+### Device management
+
+- [Devices and examples](https://emoraos.github.io/devkit-docs/en/manager/gui.md) · Device discovery, registration, diagnostics, demo management and versions
+- [Connections](https://emoraos.github.io/devkit-docs/en/manager/services.md) · MQTT broker, access files and WebSocket V3/V4
+
+### Demo applications
+
+- [RMC Studio](https://emoraos.github.io/devkit-docs/en/demos/rmc-studio.md) · Point clouds, physiological signals, stereo sound direction and source code
+- [LED Studio](https://emoraos.github.io/devkit-docs/en/demos/led-studio.md) · Canvas output, refresh rate, control and playback recovery
+
+### Guides
+
+- [List devices and UIDs](https://emoraos.github.io/devkit-docs/en/guides/discover.md) · viewer · full hardware UIDs · [list_devices.py](https://emoraos.github.io/devkit-docs/examples/list_devices.py)
+- [Read breathing rate](https://emoraos.github.io/devkit-docs/en/guides/radar-vitals.md) · viewer · radar.vitals, current session and valid metrics only · [radar_vitals.py](https://emoraos.github.io/devkit-docs/examples/radar_vitals.py)
+- [Light a pixel](https://emoraos.github.io/devkit-docs/en/guides/led-pixel.md) · operator · pixel control and offline preview · [led_pixel.py](https://emoraos.github.io/devkit-docs/examples/led_pixel.py)
+- [Build and share a demo](https://emoraos.github.io/devkit-docs/en/guides/new-demo.md) · standalone · Blank Demo, sharing and offline ZIP
+
+### Reference
+
+- [Python SDK](https://emoraos.github.io/devkit-docs/en/reference/python-sdk.md) · Python SDK installation, emoraos_manager calls and access scopes
+- [MQTT topics and requests](https://emoraos.github.io/devkit-docs/en/reference/mqtt.md) · MQTT topics, JSON messages, requests and responses
+- [Vital signs and waveforms](https://emoraos.github.io/devkit-docs/en/reference/radar-vitals.md) · Heart rate, breathing rate, waveforms, session matching and missing data
+- [LED frame format](https://emoraos.github.io/devkit-docs/en/reference/led-frame.md) · RGB888 wire format, 192 bytes, pixel numbers and coordinates
+
+### Hackathons
+
+- [Hackathon guide](https://emoraos.github.io/devkit-docs/en/events/hackathon.md) · 2026 event guide · loans, venue Wi-Fi, V4 inference endpoint and support
+
+### Support and versions
+
+- [Troubleshooting](https://emoraos.github.io/devkit-docs/en/help/troubleshooting.md) · Connection issues, device status and missing readings
+- [Release notes](https://emoraos.github.io/devkit-docs/en/releases/compatibility.md) · Bundled versions, independent updates and protocol compatibility

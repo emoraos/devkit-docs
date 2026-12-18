@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 138" width="720" height="138" role="img" aria-labelledby="title">
+  <title id="title">RMC Module · LED Module · 2.4G Receiver</title>
+  <rect width="720" height="138" rx="6" fill="#f5f9fe"/>
+  <path d="M240 22v94m240-94v94" stroke="#d7e5f6"/>
+
+  <!-- Signal waveform -->
+  <g transform="translate(120 53)" fill="none" stroke-width="6" stroke-linecap="round">
+    <path stroke="#1f48d2" d="M-30-4v8m10-17v26m10-38v50M0-12v24m10-19v14"/>
+    <path stroke="#36b6ff" d="M20-17v34m10-23v12"/>
+  </g>
+
+  <!-- 8 × 8 light matrix -->
+  <g transform="translate(332 25)" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="0 8">
+    <path stroke="#cbdff4" d="M0 0h57M0 8h57M0 16h57M0 24h57M0 32h57M0 40h57M0 48h57M0 56h57"/>
+    <path stroke="#1f48d2" d="M0 24h1M0 32h9M0 40h17M8 48h17M16 56h17"/>
+    <path stroke="#36b6ff" d="M8 16h1M8 24h9M16 32h9M24 40h9M32 48h9M40 56h9"/>
+    <path stroke="#51f4a6" d="M16 8h1M16 16h9M24 24h9M32 32h9M40 40h9M48 48h9"/>
+  </g>
+
+  <!-- Wireless link -->
+  <g transform="translate(600 53)" fill="none" stroke-width="5.5" stroke-linecap="round">
+    <circle r="6.5" fill="#1f48d2"/>
+    <path stroke="#1f48d2" d="M-14-13a19 19 0 0 0 0 26m28-26a19 19 0 0 1 0 26"/>
+    <path stroke="#36b6ff" d="M-23-22a32 32 0 0 0 0 44m46-44a32 32 0 0 1 0 44"/>
+  </g>
+  <g text-anchor="middle" fill="#1a1e29" font-family="Arial, sans-serif" font-size="18" font-weight="600">
+    <text x="120" y="114">RMC Module</text>
+    <text x="360" y="114">LED Module</text>
+    <text x="600" y="114">2.4G Receiver</text>
+  </g>
+</svg>
