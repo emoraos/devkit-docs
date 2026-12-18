@@ -13,7 +13,8 @@
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
       <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
-      <link rel="stylesheet" type="text/css" href="../_static/agent-copy.css?v=c44398d2" />
+      <link rel="stylesheet" type="text/css" href="../_static/agent-copy.css?v=ad4d84da" />
+      <link rel="stylesheet" type="text/css" href="../_static/layout.css?v=14921550" />
 
   
     <link rel="canonical" href="https://emoraos.github.io/devkit-docs/zh-cn/index.html" />
@@ -349,14 +350,6 @@
 </li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../CONTRIBUTING.html">维护手册</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../CONTRIBUTING.html#sphinx">用 Sphinx 构建</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../CONTRIBUTING.html#id1">链接与图示</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../CONTRIBUTING.html#agent">给 Agent 的目录</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../CONTRIBUTING.html#id2">改稿和检查</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../CONTRIBUTING.html#id3">审核与公开</a></li>
-</ul>
-</li>
 </ul>
 
         </div>
@@ -385,6 +378,8 @@
              
   <section id="emoraos-dev-kit">
 <h1>EmoraOS Dev Kit<a class="headerlink" href="#emoraos-dev-kit" title="Link to this heading"></a></h1>
+<div class="handbook-start docutils container">
+<div class="handbook-intro docutils container">
 <p><strong>EmoraOS Dev Kit</strong> 是 <a class="reference external" href="https://www.finnox.cn/zh/emora">EmoraOS</a> 的硬件开发套件。EmoraOS 让应用借助情感智能模型，从声音、画面和生理信号中理解人的状态和意图。用这套硬件，你可以在电脑上搭建交互原型，验证应用何时回应用户、怎样回应。</p>
 <p><img alt="波形代表 RMC Module 感知信号，点阵代表 LED Module 的灯光反馈，无线电波代表 2.4G 接收机" src="../_images/dev-kit.svg" /></p>
 <ul class="simple">
@@ -393,6 +388,7 @@
 </ul>
 <p>两个模块可以单独使用，也可以配合使用。用 <a class="reference internal" href="manager/gui.html"><span class="std std-doc">EmoraOS Dev Kit Manager</span></a> 连接设备、运行示例，再按<a class="reference internal" href="guides/discover.html"><span class="std std-doc">编程指南</span></a>把设备接入自己的应用。</p>
 <p><a class="reference internal" href="../en/index.html"><span class="std std-doc">English</span></a> · <a class="reference internal" href="start/install.html"><span class="std std-doc">安装与下载</span></a> · <a class="reference internal" href="start/first-run.html"><span class="std std-doc">首次运行</span></a> · <a class="reference internal" href="events/hackathon.html"><span class="std std-doc">黑客松现场指南</span></a> · <a class="reference internal" href="releases/compatibility.html"><span class="std std-doc">版本说明</span></a></p>
+</div>
 <details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 agent-map" id="agent" open="open">
 <summary class="sd-summary-title sd-card-header">
 <span class="sd-summary-text">给 Agent 的项目目录</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
@@ -419,7 +415,9 @@ EmoraOS Dev Kit Manager 用于管理设备和运行示例。
 </pre></div>
 </div>
 </div>
-</details><p><a class="reference internal" href="start/first-run.html#rmc-module"><span class="std std-ref">开发范例：用 RMC Module 显示呼吸率</span></a> · <a class="reference external" href="../llms.txt">Agent 文档索引</a></p>
+</details></div>
+<p><a class="reference internal" href="start/first-run.html#rmc-module"><span class="std std-ref">开发范例：用 RMC Module 显示呼吸率</span></a> · <a class="reference external" href="../llms.txt">Agent 文档索引</a></p>
+<div class="handbook-chapters docutils container">
 <section id="id1">
 <h2>快速入门<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
 <div class="toctree-wrapper compound">
@@ -495,6 +493,8 @@ EmoraOS Dev Kit Manager 用于管理设备和运行示例。
 <li class="toctree-l1"><a class="reference internal" href="releases/compatibility.html">版本说明</a></li>
 </ul>
 </div>
+</section>
+</div>
 <details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3 agent-page">
 <summary class="sd-summary-title sd-card-header">
 <span class="sd-summary-text">本页 Markdown</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
@@ -527,7 +527,6 @@ https://emoraos.github.io/devkit-docs/llms.txt
 </div>
 </details><hr class="docutils" />
 <p>手册 1.0 · 2026-12-18 · JBY</p>
-</section>
 </section>
 
 

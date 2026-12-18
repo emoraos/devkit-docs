@@ -30,11 +30,6 @@
 .agent-heading button.agent-copy svg { width: 1.25em; height: 1.25em; stroke: currentColor; }
 .agent-page .sd-summary-text { flex: 1; }
 .agent-page .sd-summary-state-marker { margin-left: .5em; }
-.rst-content .wy-table-responsive table.handbook-overview { width: 100%; }
-.rst-content .wy-table-responsive table.handbook-overview :is(td, th, p) {
-  white-space: normal;
-  overflow-wrap: anywhere;
-}
 .rst-content .agent-map .highlight pre {
   white-space: pre-wrap;
   overflow-wrap: anywhere;

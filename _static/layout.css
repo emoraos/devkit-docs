@@ -1,0 +1,96 @@
+/* Keep the theme's mobile drawer and print layout. Centre the desktop reading area. */
+@media screen and (min-width: 769px) {
+  .wy-nav-content-wrap {
+    background: #fcfcfc;
+  }
+  .wy-nav-content {
+    margin-inline: auto;
+    max-width: 72rem;
+    padding-inline: clamp(2rem, 3.4vw, 4rem);
+  }
+  .rst-content .handbook-intro img {
+    display: block;
+    margin-inline: auto;
+    width: min(100%, 52rem);
+  }
+  .rst-content .agent-map .highlight-text {
+    margin-bottom: 0;
+  }
+}
+
+/* Wrap prose and long identifiers in tables without changing code samples. */
+@media screen {
+  .rst-content table.docutils {
+    width: 100%;
+  }
+  .rst-content table.docutils :is(th, td, p),
+  .rst-content :is(p, li) code.literal .pre {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  html.writer-html5 .rst-content table.docutils :is(th, td) > p {
+    font-size: clamp(.875rem, .74rem + .23vw, 1rem);
+    line-height: 1.55;
+  }
+  .rst-content table.docutils code {
+    font-size: .875em;
+  }
+}
+
+@media screen and (max-width: 56rem) {
+  .rst-content table.docutils :is(td, th) {
+    padding: .42rem .5rem;
+  }
+  .rst-content table.docutils:has(tr > :nth-child(4)) {
+    min-width: 32rem;
+  }
+}
+
+@media screen and (min-width: 68rem) {
+  .handbook-chapters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+    margin-block: 2rem 1rem;
+  }
+  .handbook-chapters > section {
+    padding-top: 1.2rem;
+    border-top: 1px solid #e1e6ee;
+  }
+}
+
+/* Only the landing pages have parallel reading paths. */
+@media screen and (min-width: 100rem) {
+  .wy-nav-content:has(.handbook-start) {
+    max-width: 108rem;
+  }
+  .handbook-start {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(2rem, 3.2vw, 5rem);
+    margin-bottom: 1rem;
+  }
+  .handbook-start > * {
+    min-width: 0;
+  }
+  .handbook-chapters {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .rst-content [role="main"] {
+    font-size: clamp(1.0625rem, .85rem + .21vw, 1.125rem);
+  }
+  .rst-content [role="main"] :is(p, li) {
+    font-size: inherit;
+    line-height: 1.65;
+  }
+  .rst-content .handbook-start .agent-map .highlight pre {
+    font-size: clamp(13px, .6rem + .22vw, 15px);
+    line-height: 1.55;
+  }
+  .handbook-start + section#english {
+    border-top: 1px solid #e1e6ee;
+    margin-top: 2rem;
+    padding-top: 2rem;
+  }
+}
