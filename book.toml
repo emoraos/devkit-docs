@@ -1,0 +1,131 @@
+[versions]
+manager = "0.7.27-studio.144"
+sdk = "0.4.3"
+mqtt = "v1"
+led_studio = "0.3.69"
+rmc_studio = "0.5.6"
+
+[[sections]]
+zh-cn = "快速入门"
+en = "Getting started"
+pages = ["start/install", "start/first-run"]
+
+[[sections]]
+zh-cn = "硬件模块"
+en = "Hardware"
+pages = ["hardware/rmc-module", "hardware/led-module", "hardware/receiver"]
+
+[[sections]]
+zh-cn = "管理软件"
+en = "Device management"
+pages = ["manager/gui", "manager/services"]
+
+[[sections]]
+zh-cn = "示例程序"
+en = "Demo applications"
+pages = ["demos/rmc-studio", "demos/led-studio"]
+
+[[sections]]
+zh-cn = "编程指南"
+en = "Guides"
+pages = ["guides/discover", "guides/radar-vitals", "guides/led-pixel", "guides/new-demo"]
+
+[[sections]]
+zh-cn = "接口参考"
+en = "Reference"
+pages = ["reference/python-sdk", "reference/mqtt", "reference/radar-vitals", "reference/led-frame"]
+
+[[sections]]
+zh-cn = "黑客松"
+en = "Hackathons"
+pages = ["events/hackathon"]
+
+[[sections]]
+zh-cn = "排障与版本"
+en = "Support and versions"
+pages = ["help/troubleshooting", "releases/compatibility"]
+
+[samples]
+"guides/discover" = "examples/list_devices.py"
+"guides/radar-vitals" = "examples/radar_vitals.py"
+"guides/led-pixel" = "examples/led_pixel.py"
+
+[tasks."start/install"]
+zh-cn = "Manager 发行列表、Windows 与 Ubuntu 安装、MQTT Broker"
+en = "Manager releases, Windows and Ubuntu installation, MQTT broker"
+
+[tasks."start/first-run"]
+zh-cn = "首次启动、添加设备、确认连接、开发范例与 Agent 目录"
+en = "First launch, adding a device, connection checks, development example and agent index"
+
+[tasks."hardware/rmc-module"]
+zh-cn = "USB1 接线、放置方向、雷达、双麦和选配摄像头"
+en = "USB1, positioning, radar, stereo microphones and optional camera"
+
+[tasks."demos/rmc-studio"]
+zh-cn = "雷达点云、生理信号、双麦声源定位和源码入口"
+en = "Point clouds, physiological signals, stereo sound direction and source code"
+
+[tasks."manager/gui"]
+zh-cn = "设备发现、添加、诊断、示例管理与版本查询"
+en = "Device discovery, registration, diagnostics, demo management and versions"
+
+[tasks."reference/python-sdk"]
+zh-cn = "Python SDK 安装、emoraos_manager 调用和访问权限"
+en = "Python SDK installation, emoraos_manager calls and access scopes"
+
+[tasks."reference/radar-vitals"]
+zh-cn = "心率、呼吸率、波形、会话匹配和缺测规则"
+en = "Heart rate, breathing rate, waveforms, session matching and missing data"
+
+[tasks."reference/mqtt"]
+zh-cn = "MQTT 主题、JSON 消息、请求与回执"
+en = "MQTT topics, JSON messages, requests and responses"
+
+[tasks."hardware/led-module"]
+zh-cn = "灯光输出、矩阵坐标、指示灯和连接方式"
+en = "Lighting, matrix coordinates, indicators and connections"
+
+[tasks."demos/led-studio"]
+zh-cn = "画板输出、刷新率、控制权与播放恢复"
+en = "Canvas output, refresh rate, control and playback recovery"
+
+[tasks."help/troubleshooting"]
+zh-cn = "按设备状态、连接提示和数据缺失排查"
+en = "Connection issues, device status and missing readings"
+
+[tasks."releases/compatibility"]
+zh-cn = "Manager 随包版本、独立更新与协议兼容性"
+en = "Bundled versions, independent updates and protocol compatibility"
+
+[tasks."guides/discover"]
+zh-cn = "viewer · 设备目录和完整硬件 UID"
+en = "viewer · full hardware UIDs"
+
+[tasks."guides/led-pixel"]
+zh-cn = "operator · 单点灯光控制与离线预览"
+en = "operator · pixel control and offline preview"
+
+[tasks."guides/radar-vitals"]
+zh-cn = "viewer · radar.vitals 订阅与当前会话的有效呼吸率"
+en = "viewer · radar.vitals, current session and valid metrics only"
+
+[tasks."guides/new-demo"]
+zh-cn = "standalone · Blank Demo、分享、本地 ZIP"
+en = "standalone · Blank Demo, sharing and offline ZIP"
+
+[tasks."events/hackathon"]
+zh-cn = "2026 活动指引 · 设备借用、现场 Wi-Fi、V4 推理地址、答疑群"
+en = "2026 event guide · loans, venue Wi-Fi, V4 inference endpoint and support"
+
+[tasks."manager/services"]
+zh-cn = "MQTT Broker、连接文件、WebSocket V3/V4"
+en = "MQTT broker, access files and WebSocket V3/V4"
+
+[tasks."hardware/receiver"]
+zh-cn = "双 USB 配网、添加成员、换接收机"
+en = "pair over USB, add a saved member, switch receivers"
+
+[tasks."reference/led-frame"]
+zh-cn = "RGB888 帧格式、192 字节、灯号和坐标"
+en = "RGB888 wire format, 192 bytes, pixel numbers and coordinates"

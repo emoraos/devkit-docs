@@ -1,0 +1,10 @@
+.venv/
+_build/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*access.json
+*.pem
+*.key
+.DS_Store
