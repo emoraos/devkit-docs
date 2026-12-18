@@ -14,14 +14,14 @@ language = "zh_CN"
 extensions = ["myst_parser", "sphinx_design", "sphinx_copybutton", "handbook"]
 source_suffix = {".rst": "restructuredtext", ".md": "markdown"}
 root_doc = "README"
-include_patterns = ["README.md", "CONTRIBUTING.md", "zh-cn/**", "en/**"]
+include_patterns = ["README.md", "zh-cn/**", "en/**"]
 exclude_patterns = [".venv", "_build", ".git"]
 myst_heading_anchors = 3
 smartquotes = False
 
 html_theme = "sphinx_rtd_theme"
 html_static_path = ["tools/static"]
-html_css_files = ["agent-copy.css"]
+html_css_files = ["agent-copy.css", "layout.css"]
 html_js_files = ["agent-copy.js"]
 html_theme_options = {"navigation_depth": 4, "collapse_navigation": False}
 html_title = project

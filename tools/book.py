@@ -120,6 +120,11 @@ def check_sources():
 
 def check_html(site, *, public_url="", raw_url=""):
     public_url, raw_url = published_base(public_url), published_base(raw_url)
+    if any(site.rglob("CONTRIBUTING.*")):
+        raise ValueError("The contributor guide must stay in the source repository")
+    for path in (site / "README.md", site / "searchindex.js", site / "llms.txt"):
+        if "CONTRIBUTING" in read(path):
+            raise ValueError(f"Unexpected contributor guide reference in {path}")
     notices = "THIRD_PARTY_NOTICES.txt"
     if (site / notices).read_bytes() != (ROOT / notices).read_bytes():
         raise ValueError(f"Third-party notices differ on {site}")
@@ -172,7 +177,7 @@ def check_html(site, *, public_url="", raw_url=""):
                 if page not in directory or (public_url or raw_url) + "llms.txt" not in directory:
                     raise ValueError(f"Agent links point outside this edition on {path}")
         if path == home or path.name == "index.html":
-            if len(pages[path].select("details.agent-map[open]")) != len(languages):
+            if len(pages[path].select(".handbook-start > details.agent-map[open]")) != len(languages):
                 raise ValueError(f"Agent directory must be expanded on {path}")
     hrefs = {unquote(a["href"]) for a in article.select("a[href]")}
     for block in PARSER.parse(read(ROOT / "README.md")):

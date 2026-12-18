@@ -80,7 +80,7 @@ At the root, examples/ contains Python examples and assets/ contains images.
 
 </details>
 
-[Documentation index](llms.txt) · [维护与离线打包](CONTRIBUTING.md)
+[Documentation index](llms.txt)
 
 ---
 

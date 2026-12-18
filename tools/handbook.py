@@ -146,11 +146,8 @@ def prepare_article(app, docname, source_text):
 
 中文手册 <zh-cn/index>
 English handbook <en/index>
-维护手册 <CONTRIBUTING>
 ```
 """
-        return
-    if docname == "CONTRIBUTING":
         return
     lang, page = docname.split("/", 1)
     zh = lang == "zh-cn"
@@ -203,6 +200,31 @@ English handbook <en/index>
     source_text[0] = content + separator + credit
 
 
+def layout_home(app, doctree, docname):
+    """Group introductory text and the Agent directory without changing Markdown order."""
+    if app.builder.name != "html" or docname not in {"README", "zh-cn/index", "en/index"}:
+        return
+    root = next(doctree.findall(nodes.section))
+    for section in list(doctree.findall(nodes.section)):
+        for i, child in enumerate(section.children):
+            if "agent-map" not in child.get("classes", []):
+                continue
+            # Keep Sphinx's title, section anchors and language switch in place.
+            intro = nodes.container("", *section[1:i], classes=["handbook-intro"])
+            section[1:i + 1] = [nodes.container("", intro, child, classes=["handbook-start"])]
+            break
+    if docname == "README":
+        return
+    chapters = [child for child in root if isinstance(child, nodes.section)]
+    # The page download and credit belong below the entire directory.
+    last = chapters[-1]
+    end = next(i for i, child in enumerate(last) if "agent-page" in child.get("classes", []))
+    trailing = last[end:]
+    del last[end:]
+    start = root.index(chapters[0])
+    root[start:] = [nodes.container("", *chapters, classes=["handbook-chapters"]), *trailing]
+
+
 def render_illustrations(app, doctree, docname):
     """Render the same Mermaid fences that code hosts display, including offline."""
     if app.builder.name != "html":
@@ -211,10 +233,6 @@ def render_illustrations(app, doctree, docname):
         for photo in doctree.findall(nodes.image):
             photo["width"] = "280px" if photo["uri"].endswith("hackathon-feishu.png") else "360px"
             photo["align"] = "center"
-    homepage = docname == "README" or docname.endswith("/index")
-    if homepage or docname.endswith("/start/first-run"):
-        for table in doctree.findall(nodes.table):
-            table["classes"].append("handbook-overview")
     for block in list(doctree.findall(nodes.literal_block)):
         if (docname.endswith("/start/first-run") and block.get("language") == "text"
                 and not block.astext().startswith(f"{app.config.project} Manager ")
@@ -246,7 +264,7 @@ def stable_links(app, doctree):
 
 def page_context(app, pagename, templatename, context, doctree):
     lang = pagename.partition("/")[0]
-    if pagename in {"README", "CONTRIBUTING"}:
+    if pagename == "README":
         context["source_url_prefix"] = "./"
     if lang in LANGUAGES:
         context["language"] = "zh_CN" if lang == "zh-cn" else "en"
@@ -271,7 +289,12 @@ def export_sources(app, exception):
     shutil.copyfile(out / "README.html", out / "index.html")
     files = [source(lang, page) for lang in LANGUAGES for page in PAGES]
     files.extend(ROOT / sample for sample in SAMPLES.values())
-    files.extend([ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "THIRD_PARTY_NOTICES.txt"])
+    files.extend([ROOT / "README.md", ROOT / "THIRD_PARTY_NOTICES.txt"])
+    # Sphinx leaves removed pages behind when rebuilding an existing output directory.
+    if out.resolve() != ROOT:
+        for obsolete in (out / "CONTRIBUTING.md", out / "CONTRIBUTING.html"):
+            if obsolete.is_file() and "维护 EmoraOS Dev Kit 手册" in read(obsolete):
+                obsolete.unlink()
     # Only export pictures used by Sphinx, even when unreviewed files are present.
     files.extend(ROOT / path for path in app.env.images if path.startswith("assets/"))
     site, raw = app.config.book_public_base, app.config.book_raw_base
@@ -290,6 +313,7 @@ def setup(app):
     app.add_config_value("book_raw_base", published_base(os.environ.get("BOOK_RAW_BASE")), "env")
     app.connect("source-read", prepare_article)
     app.connect("doctree-read", stable_links, priority=300)
+    app.connect("doctree-resolved", layout_home)
     app.connect("doctree-resolved", render_illustrations)
     app.connect("html-page-context", page_context)
     app.connect("build-finished", export_sources)
